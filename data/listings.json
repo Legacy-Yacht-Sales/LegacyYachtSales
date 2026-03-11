@@ -1,0 +1,607 @@
+[
+    {
+        "id": "LYS-4940",
+        "year": 1999,
+        "make": "Silverhawk",
+        "model": "Silverhawk 24",
+        "title": "1999 Silverhawk Silverhawk 24",
+        "type": "Center Console",
+        "condition": "Used",
+        "price": 40000,
+        "status": "sold",
+        "length_ft": 24,
+        "engine_hours": 397,
+        "location": "NA",
+        "featured": false,
+        "price_reduced": false,
+        "listed_at": "2026-03-03",
+        "gallery": [
+            "/assets/img/listings/listing_20260303_e06a06315eb4.jpg",
+            "/assets/img/listings/listing_20260303_ea37e717f61f.jpg",
+            "/assets/img/listings/listing_20260303_4c817903d10e.jpg",
+            "/assets/img/listings/listing_20260303_ebd736007035.jpg",
+            "/assets/img/listings/listing_20260303_171e77aaa293.jpg"
+        ],
+        "description": {
+            "overview": "original engine with Bravo 3 drive, Zero rips in seats, zero dings on t-top, gel coat is is amazing shape. Currenly wrapped."
+        },
+        "_idx": 0,
+        "broker_name": "Alex Reid",
+        "broker_phone": "(978) 505-4432"
+    },
+    {
+        "id": "LYS-6256",
+        "year": 1999,
+        "make": "Mako",
+        "model": "Mako 253",
+        "title": "1999 Mako Mako 253",
+        "type": "Center Console",
+        "condition": "Used",
+        "price": 40000,
+        "status": "sold",
+        "length_ft": 25,
+        "engine_hours": 0,
+        "location": "NA",
+        "featured": false,
+        "price_reduced": false,
+        "listed_at": "2026-03-03",
+        "gallery": [
+            "/assets/img/listings/listing_20260303_4f2d3779fce6.jpg",
+            "/assets/img/listings/listing_20260303_749db599f2d0.jpg",
+            "/assets/img/listings/listing_20260303_630b34144cf1.jpg",
+            "/assets/img/listings/listing_20260303_931a3e330c59.jpg"
+        ],
+        "description": {
+            "overview": ""
+        },
+        "_idx": 1,
+        "broker_name": "Alex Reid",
+        "broker_phone": "(978) 505-4432"
+    },
+    {
+        "id": "LYS-5387",
+        "year": 2016,
+        "make": "Boston Whaler",
+        "model": "Whaler 170",
+        "title": "2016 Boston Whaler Whaler 170",
+        "type": "Center Console",
+        "condition": "Used",
+        "price": 28000,
+        "status": "sold",
+        "length_ft": 17,
+        "engine_hours": 0,
+        "location": "NA",
+        "featured": false,
+        "price_reduced": false,
+        "listed_at": "2026-03-03",
+        "gallery": [
+            "/assets/img/listings/listing_20260303_2b24df993d4f.jpg",
+            "/assets/img/listings/listing_20260303_53c825abed9e.jpg",
+            "/assets/img/listings/listing_20260303_9770c2fce575.jpg",
+            "/assets/img/listings/listing_20260303_b748f1168430.jpg"
+        ],
+        "description": {
+            "overview": ""
+        },
+        "_idx": 2,
+        "broker_name": "Alex Reid",
+        "broker_phone": "(978) 505-4432"
+    },
+    {
+        "id": "LYS-2074",
+        "year": 2006,
+        "make": "Grady White",
+        "model": "Marlin 300",
+        "title": "2006 Grady White Marlin 300",
+        "type": "Fishing Boat",
+        "condition": "Used",
+        "price": 120000,
+        "status": "sold",
+        "length_ft": 25,
+        "engine_hours": 0,
+        "location": "NA",
+        "featured": false,
+        "price_reduced": false,
+        "listed_at": "2026-03-03",
+        "gallery": [
+            "/assets/img/listings/listing_20260303_204c0fd03189.jpg",
+            "/assets/img/listings/listing_20260303_4c9bae60e59b.jpg",
+            "/assets/img/listings/listing_20260303_989dfa1f99ad.jpg",
+            "/assets/img/listings/listing_20260303_3cb2fbfc80aa.jpg",
+            "/assets/img/listings/listing_20260303_43a7e368e351.jpg",
+            "/assets/img/listings/listing_20260303_c230ea1e8104.jpg",
+            "/assets/img/listings/listing_20260303_9f809bb3ff27.jpg"
+        ],
+        "description": {
+            "overview": ""
+        },
+        "_idx": 3,
+        "broker_name": "Alex Reid",
+        "broker_phone": "(978) 505-4432"
+    },
+    {
+        "id": "LYS-5337",
+        "year": 2002,
+        "make": "Sea Craft",
+        "model": "Sea Craft 21",
+        "title": "2002 Sea Craft Sea Craft 21",
+        "type": "Center Console",
+        "condition": "Used",
+        "price": 35000,
+        "status": "sold",
+        "length_ft": 21,
+        "engine_hours": 0,
+        "location": "NA",
+        "featured": false,
+        "price_reduced": false,
+        "listed_at": "2026-03-03",
+        "gallery": [
+            "/assets/img/listings/listing_20260303_287920246b47.jpg",
+            "/assets/img/listings/listing_20260303_7c571968ef12.jpg",
+            "/assets/img/listings/listing_20260303_46c0fd709e0a.jpg",
+            "/assets/img/listings/listing_20260303_050c8ab7684c.jpg",
+            "/assets/img/listings/listing_20260303_5fc61450f349.jpg"
+        ],
+        "description": {
+            "overview": ""
+        },
+        "_idx": 4
+    },
+    {
+        "id": "LYS-5193",
+        "year": 2022,
+        "make": "SeaFox",
+        "model": "Avenger 24",
+        "title": "2022 SeaFox Avenger 24",
+        "type": "Center Console",
+        "condition": "Used",
+        "price": 95000,
+        "status": "sold",
+        "length_ft": 24,
+        "engine_hours": 0,
+        "location": "NA",
+        "featured": false,
+        "price_reduced": false,
+        "listed_at": "2026-03-03",
+        "gallery": [
+            "/assets/img/listings/listing_20260303_d2e98c714c40.jpg",
+            "/assets/img/listings/listing_20260303_5ac48d356fec.jpg",
+            "/assets/img/listings/listing_20260303_bc885aae1bd2.jpg",
+            "/assets/img/listings/listing_20260303_35bfe62cdd55.jpg",
+            "/assets/img/listings/listing_20260303_15c050962432.jpg",
+            "/assets/img/listings/listing_20260303_e15d5a2b38b3.jpg",
+            "/assets/img/listings/listing_20260303_e7fc96740604.jpg",
+            "/assets/img/listings/listing_20260303_855025ea8c0b.jpg"
+        ],
+        "description": {
+            "overview": ""
+        },
+        "_idx": 5,
+        "broker_name": "Alex Reid",
+        "broker_phone": "(978) 505-4432"
+    },
+    {
+        "id": "LYS-3744",
+        "year": 2017,
+        "make": "Robalo 242",
+        "model": "Robalo 242",
+        "title": "2017 Robalo 242 Robalo 242",
+        "type": "Center Console",
+        "condition": "Used",
+        "price": 65000,
+        "status": "sold",
+        "length_ft": 24,
+        "engine_hours": 0,
+        "location": "NA",
+        "featured": false,
+        "price_reduced": false,
+        "listed_at": "2026-03-03",
+        "gallery": [
+            "/assets/img/listings/listing_20260303_1efab6979ab0.jpg",
+            "/assets/img/listings/listing_20260303_9e69673b207d.jpg",
+            "/assets/img/listings/listing_20260303_e21071fa3462.jpg",
+            "/assets/img/listings/listing_20260303_bcfb2273390f.jpg",
+            "/assets/img/listings/listing_20260303_70acadfc300a.jpg"
+        ],
+        "description": {
+            "overview": ""
+        },
+        "_idx": 6,
+        "broker_name": "Alex Reid",
+        "broker_phone": "(978) 505-4432"
+    },
+    {
+        "id": "LYS-2611",
+        "year": 2005,
+        "make": "Buddy David",
+        "model": "David 28",
+        "title": "2005 Buddy David David 28",
+        "type": "Center Console",
+        "condition": "Used",
+        "price": 180000,
+        "status": "sold",
+        "length_ft": 28,
+        "engine_hours": 0,
+        "location": "NA",
+        "featured": false,
+        "price_reduced": false,
+        "listed_at": "2026-03-03",
+        "gallery": [
+            "/assets/img/listings/listing_20260303_dbb0b668dae4.jpg"
+        ],
+        "description": {
+            "overview": ""
+        },
+        "_idx": 7,
+        "broker_name": "Alex Reid",
+        "broker_phone": "(978) 505-4432"
+    },
+    {
+        "id": "LYS-9714",
+        "year": 2018,
+        "make": "Sea Hunt",
+        "model": "Sea Hunt 27",
+        "title": "2018 Sea Hunt Sea Hunt 27",
+        "type": "Center Console",
+        "condition": "Used",
+        "price": 120000,
+        "status": "sold",
+        "length_ft": 27,
+        "engine_hours": 0,
+        "location": "NA",
+        "featured": false,
+        "price_reduced": false,
+        "listed_at": "2026-03-03",
+        "gallery": [
+            "/assets/img/listings/listing_20260303_286a8e7cab7a.jpg",
+            "/assets/img/listings/listing_20260303_7f63895972d1.jpg",
+            "/assets/img/listings/listing_20260303_58633cbb015d.jpg",
+            "/assets/img/listings/listing_20260303_8270092103ac.jpg"
+        ],
+        "description": {
+            "overview": ""
+        },
+        "_idx": 8,
+        "broker_name": "Alex Reid",
+        "broker_phone": "(978) 505-4432"
+    },
+    {
+        "id": "LYS-4950",
+        "year": 1973,
+        "make": "Seacraft",
+        "model": "Seacraft 23",
+        "title": "1973 Seacraft Seacraft 23",
+        "type": "Center Console",
+        "condition": "Used",
+        "price": 110000,
+        "status": "sold",
+        "length_ft": 23,
+        "engine_hours": 0,
+        "location": "NA",
+        "featured": false,
+        "price_reduced": false,
+        "listed_at": "2026-03-03",
+        "gallery": [
+            "/assets/img/listings/listing_20260303_ee9f80eb28ea.jpg",
+            "/assets/img/listings/listing_20260303_2514bb104e10.jpg",
+            "/assets/img/listings/listing_20260303_13d76e546bb7.jpg",
+            "/assets/img/listings/listing_20260303_b5e000ffe5e6.jpg"
+        ],
+        "description": {
+            "overview": ""
+        },
+        "_idx": 9,
+        "broker_name": "Alex Reid",
+        "broker_phone": "(978) 505-4432"
+    },
+    {
+        "id": "LYS-3142",
+        "year": 2015,
+        "make": "Scout",
+        "model": "30 LXF",
+        "title": "2015 Scout 30 LXF",
+        "type": "Center Console",
+        "condition": "Used",
+        "price": 170000,
+        "status": "sold",
+        "length_ft": 30,
+        "engine_hours": 0,
+        "location": "NA",
+        "featured": false,
+        "price_reduced": false,
+        "listed_at": "2026-03-03",
+        "gallery": [
+            "/assets/img/listings/listing_20260303_08c53fb095f3.jpg",
+            "/assets/img/listings/listing_20260303_b5382c472e57.jpg",
+            "/assets/img/listings/listing_20260303_f2d0388a45dc.jpg"
+        ],
+        "description": {
+            "overview": ""
+        },
+        "_idx": 10,
+        "broker_name": "Alex Reid",
+        "broker_phone": "(978) 505-4432"
+    },
+    {
+        "id": "LYS-7180",
+        "year": 2009,
+        "make": "Yellowfin",
+        "model": "Yellowfin 34",
+        "title": "2009 Yellowfin Yellowfin 34",
+        "type": "Center Console",
+        "condition": "Used",
+        "price": 205000,
+        "status": "sold",
+        "length_ft": 34,
+        "engine_hours": 0,
+        "location": "NA",
+        "featured": false,
+        "price_reduced": false,
+        "listed_at": "2026-03-03",
+        "gallery": [
+            "/assets/img/listings/listing_20260303_d5b36e3b2f7b.jpg",
+            "/assets/img/listings/listing_20260303_61fcc99dce1c.jpg",
+            "/assets/img/listings/listing_20260303_22f43a66ac2b.jpg",
+            "/assets/img/listings/listing_20260303_6dfc5e4a5bf4.jpg",
+            "/assets/img/listings/listing_20260303_da91b14aa5e1.jpg",
+            "/assets/img/listings/listing_20260303_b556682a3e2f.jpg",
+            "/assets/img/listings/listing_20260303_24e0e4fdb89d.jpg"
+        ],
+        "description": {
+            "overview": ""
+        },
+        "_idx": 11,
+        "broker_name": "Alex Reid",
+        "broker_phone": "(978) 505-4432"
+    },
+    {
+        "id": "LYS-8595",
+        "year": 2013,
+        "make": "Parker",
+        "model": "Parker 2320",
+        "title": "2013 Parker Parker 2320",
+        "type": "Center Cosole",
+        "condition": "Used",
+        "price": 65000,
+        "status": "sold",
+        "length_ft": 23,
+        "engine_hours": 0,
+        "location": "NA",
+        "featured": false,
+        "price_reduced": false,
+        "listed_at": "2026-03-03",
+        "gallery": [
+            "/assets/img/listings/listing_20260303_fdc3c79176cc.jpg",
+            "/assets/img/listings/listing_20260303_6f90a3cb6369.jpg",
+            "/assets/img/listings/listing_20260303_1335c79b94f0.jpg",
+            "/assets/img/listings/listing_20260303_a40871df4639.jpg"
+        ],
+        "description": {
+            "overview": ""
+        },
+        "_idx": 12,
+        "broker_name": "Alex Reid",
+        "broker_phone": "(978) 505-4432"
+    },
+    {
+        "id": "LYS-4227",
+        "year": 1997,
+        "make": "Maverick",
+        "model": "Maverick 18",
+        "title": "1997 Maverick Maverick 18",
+        "type": "Center Console",
+        "condition": "Used",
+        "price": 35000,
+        "status": "sold",
+        "length_ft": 18,
+        "engine_hours": 0,
+        "location": "NA",
+        "featured": false,
+        "price_reduced": false,
+        "listed_at": "2026-03-03",
+        "gallery": [
+            "/assets/img/listings/listing_20260303_34680762c75b.jpg",
+            "/assets/img/listings/listing_20260303_23840749181d.jpg",
+            "/assets/img/listings/listing_20260303_0e3f022ad8f6.jpg",
+            "/assets/img/listings/listing_20260303_d09d64fa8837.jpg",
+            "/assets/img/listings/listing_20260303_38bc82229aa3.jpg",
+            "/assets/img/listings/listing_20260303_798217b0f01c.jpg",
+            "/assets/img/listings/listing_20260303_eb363c1b1b80.jpg"
+        ],
+        "description": {
+            "overview": ""
+        },
+        "_idx": 13,
+        "broker_name": "Alex Reid",
+        "broker_phone": "(978) 505-4432"
+    },
+    {
+        "id": "LYS-3739",
+        "year": 2021,
+        "make": "Contender",
+        "model": "Contender 25T",
+        "title": "2021 Contender Contender 25T",
+        "type": "Center Console",
+        "condition": "Used",
+        "price": 160000,
+        "status": "sold",
+        "length_ft": 25,
+        "engine_hours": 0,
+        "location": "NA",
+        "featured": false,
+        "price_reduced": false,
+        "listed_at": "2026-03-03",
+        "gallery": [
+            "/assets/img/listings/listing_20260303_59899337612d.jpg"
+        ],
+        "description": {
+            "overview": ""
+        },
+        "_idx": 14,
+        "broker_name": "Alex Reid",
+        "broker_phone": "(978) 505-4432"
+    },
+    {
+        "id": "LYS-6108",
+        "year": 2008,
+        "make": "Grady White",
+        "model": "Express 305",
+        "title": "2008 Grady White Express 305",
+        "type": "Boat",
+        "condition": "Used",
+        "price": 155000,
+        "status": "available",
+        "length_ft": 32.6,
+        "engine_hours": 150,
+        "location": "Chester, CT.",
+        "broker_name": "Will Bouldry",
+        "broker_phone": "777-283-1779",
+        "featured": false,
+        "price_reduced": false,
+        "listed_at": "2026-03-06",
+        "gallery": [
+            "/assets/img/listings/listing_20260306_692d3d31fcde.jpg",
+            "/assets/img/listings/listing_20260306_37cb0c18e742.jpg",
+            "/assets/img/listings/listing_20260306_b25686ef517f.jpg",
+            "/assets/img/listings/listing_20260306_0f6e04ab0059.jpg",
+            "/assets/img/listings/listing_20260306_cd200f159b4b.jpg"
+        ],
+        "description": {
+            "overview": "This 2008 Grady White was re-powered in 2023 with Yamaha F300 motors that come with a transferable warranty through 2028. She is perfect for family cruising and fishing. The boat has been meticulously maintained and is in overall good condition. The boat is currently in Chester, CT.\r\n\r\nPlease message me for more information.\r\n\r\nBoat Specs:\r\nLOA 32'7\"\r\nBeam 10'7\"\r\nHull Draft 1'7\"\r\nDisplacement 8,580lbs\r\nFuel capacity is roughly 300 gallons\r\n\r\nPower:\r\nTwin Yamaha F300XCB 2023 motors\r\n300 HP\r\nRoughly 150 hours\r\nTransferable warranty through 2028\r\nOriginal motors had 255 hours at the last service completed before re-power.\r\n\r\nGenerator:\r\nFischer Panda P4 FC\r\nHas roughly 40 hours\r\n\r\nAdditional Features:\r\nICOM IC-M504 w. GPS Radio\r\nGarmin HD Radar\r\nGarmin GPS Map 5212\r\nSIMRAD AP 24 Auto Pilot\r\nVetus Bow Thruster\r\nLewmar Windlass with Delta Anchor\r\nTaco outriggers\r\n32 gallon fresh water tank\r\nSeaward 6 gallon hot water heater\r\nVacuflush toilet with 10 gal holding tank\r\nRefrigerator, AC/DC powered\r\nSingle burner electric stove"
+        },
+        "_idx": 15,
+        "engine_type": "Twin Yamaha F300XCB 2023 motors",
+        "specs": {
+            "beam_ft": 10.6,
+            "draft_ft": 1.6,
+            "weight_lbs": 8580,
+            "fuel_gal": 300,
+            "water_gal": 32,
+            "hull": ""
+        },
+        "broker_email": "ronaneaton825@gmail.com"
+    },
+    {
+        "id": "LYS-7988",
+        "year": 1971,
+        "make": "Formula",
+        "model": "233",
+        "title": "1971 Formula 233",
+        "type": "Fishing Boat",
+        "condition": "Used",
+        "price": 80000,
+        "status": "available",
+        "length_ft": 23.3,
+        "engine_hours": 1150,
+        "location": "NA",
+        "broker_name": "Alex Reid",
+        "broker_phone": "(978) 505-4432",
+        "featured": false,
+        "price_reduced": false,
+        "listed_at": "2026-03-06",
+        "gallery": [
+            "/assets/img/listings/listing_20260306_ee7216fc2bf2.jpg",
+            "/assets/img/listings/listing_20260306_2b9eaf3c8bf1.jpg",
+            "/assets/img/listings/listing_20260306_aff8052219ad.jpg",
+            "/assets/img/listings/listing_20260306_1707e430560e.jpg",
+            "/assets/img/listings/listing_20260306_31c94885b2e8.jpg"
+        ],
+        "engine_type": "twin 2024 Yamaha 150 outboards",
+        "specs": {
+            "beam_ft": 8.3,
+            "draft_ft": null,
+            "weight_lbs": null,
+            "fuel_gal": null,
+            "water_gal": null,
+            "hull": ""
+        },
+        "description": {
+            "overview": "1971 Formula 233 \u2013 Fully Rebuilt & Repowered\r\nCompletely rebuilt 1971 Formula 233 powered by twin 2024 Yamaha 150 outboards (1150 hours). This is a rock-solid, turn-key boat that has been meticulously maintained and thoughtfully upgraded.\r\nHighlights:\r\nTwin 2024 Yamaha 150\u2019s \u2013 1150 hours\r\nFully rewired boat\r\nUpgraded Garmin electronics\r\nRadar and upgraded transducers\r\nCoosa board deck and pilot house\r\nAll stainless hardware throughout\r\nHull is solid and dependable \u2014 a classic deep-V known for its legendary ride, rebuilt the right way.\r\nTrailer:\r\n2023 Loadmaster dual-axle I-beam trailer available\r\nAll stainless hardware\r\nExcellent condition\r\nBoat is available for sea trial for serious buyers."
+        }
+    },
+    {
+        "id": "LYS-8931",
+        "year": 2002,
+        "make": "Wellcraft 40",
+        "model": "Rivera 400 Coastal",
+        "title": "2002 Wellcraft 40 Rivera 400 Coastal",
+        "type": "Boat",
+        "condition": "Used",
+        "price": 220000,
+        "status": "available",
+        "length_ft": 40,
+        "engine_hours": 1800,
+        "location": "NA",
+        "broker_name": "Will Bouldry",
+        "broker_phone": "777-283-1779",
+        "featured": false,
+        "price_reduced": false,
+        "listed_at": "2026-03-06",
+        "gallery": [
+            "/assets/img/listings/listing_20260306_192c627e9899.jpg",
+            "/assets/img/listings/listing_20260306_4009ed7a3dae.jpg",
+            "/assets/img/listings/listing_20260306_9b97827cd59c.jpg",
+            "/assets/img/listings/listing_20260306_a17d4fae05aa.jpg",
+            "/assets/img/listings/listing_20260306_6457123a5263.jpg",
+            "/assets/img/listings/listing_20260306_f3ebe762f738.jpg"
+        ],
+        "engine_type": "twin 480HP Volvo diesel engines",
+        "specs": {
+            "beam_ft": 14.5,
+            "draft_ft": 4.1,
+            "weight_lbs": 22050,
+            "fuel_gal": null,
+            "water_gal": null,
+            "hull": ""
+        },
+        "description": {
+            "overview": "Whether you are looking for an affordable sportfish or a great family boat, this Wellcraft 40 is turnkey ready to go!! This is a great boat that has been thoroughly gone through over the past two years of our ownership, as well as prior to when we purchased it. It has received numerous upgrades and services and is truly turnkey.\r\nPowered by twin 480HP Volvo diesel engines with approximately 1,800 hours. The 1,000-hour service was completed this spring. Recent mechanical updates include:\r\n\u2022 New starters\r\n\u2022 New batteries\r\n\u2022 Generator major service (spring)\r\n\u2022 Rebuilt VacuFlush toilet system\r\n\u2022 New outdoor refrigerator/freezer system\r\n\u2022 Ice maker replaced\r\nThe isinglass is 3 years old and in great shape.\r\nTons of storage throughout. Includes an emergency life raft for added peace of mind.\r\nThis boat has been very well maintained and loved. We're only selling because it's time for us to move up. Photos of the 1,000-hour service are included.\r\n$220,000 OBO"
+        },
+        "_idx": 17
+    },
+    {
+        "id": "LYS-6453",
+        "year": 2018,
+        "make": "Hell's Bay Estro",
+        "model": "Fighting Lady Yellow",
+        "title": "2018 Hell's Bay Estro Fighting Lady Yellow",
+        "type": "Boat",
+        "condition": "Used",
+        "price": 120000,
+        "status": "available",
+        "length_ft": 20,
+        "engine_hours": 0,
+        "location": "NA",
+        "broker_name": "Alex Reid",
+        "broker_phone": "(978) 505-4432",
+        "broker_email": "areidlys@gmail.com",
+        "featured": false,
+        "price_reduced": false,
+        "listed_at": "2026-03-10",
+        "gallery": [
+            "/assets/img/listings/listing_20260310_dcc3b1e07d3b.jpg",
+            "/assets/img/listings/listing_20260310_f931052b68bd.jpg",
+            "/assets/img/listings/listing_20260310_3cf601d91ed2.jpg",
+            "/assets/img/listings/listing_20260310_5ece3f7ca6e5.jpg",
+            "/assets/img/listings/listing_20260310_613b628ff4cb.jpg",
+            "/assets/img/listings/listing_20260310_a76a8eb468cc.jpg",
+            "/assets/img/listings/listing_20260310_cae4d2bf7d84.jpg",
+            "/assets/img/listings/listing_20260310_4547d046995d.jpg",
+            "/assets/img/listings/listing_20260310_2cc6a63e0c3e.jpg",
+            "/assets/img/listings/listing_20260310_d14ae2d2b306.jpg"
+        ],
+        "engine_type": "Single Mercury Verado 350HP",
+        "specs": {
+            "beam_ft": null,
+            "draft_ft": null,
+            "weight_lbs": null,
+            "fuel_gal": null,
+            "water_gal": null,
+            "hull": ""
+        },
+        "description": {
+            "overview": "2018 Hell\u2019s Bay Estero powered by a single 350HP Verado. Extremely clean, fully upgraded, and professionally maintained.\r\nElectronics have been completely updated with larger Garmin displays and added radar. Brand-new 36V Garmin Force Kraken saltwater bow-mount trolling motor with wireless integration to Garmin chartplotters (photo shows original Minn Kota). JL Audio premium marine sound system. Rigid Industries E-Series Pro 30\u201d LED light bar on T-top.\r\nEngine receives 500-hour service every winter. Stored each off-season in a heated warehouse.\r\nIncludes heavy-duty dual-axle aluminum trailer built specifically for this model and full Coast Guard package.\r\nTurnkey and ready to fish"
+        },
+        "_idx": 18
+    }
+]

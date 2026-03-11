@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="1600" height="1000" viewBox="0 0 1600 1000" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Boat photo placeholder">
+  <defs>
+    <linearGradient id="g" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#0b1f2a"/>
+      <stop offset="1" stop-color="#12384a"/>
+    </linearGradient>
+  </defs>
+  <rect width="1600" height="1000" fill="url(#g)"/>
+  <rect x="120" y="120" width="1360" height="760" rx="28" fill="rgba(255,255,255,0.06)" stroke="rgba(255,255,255,0.18)" stroke-width="2"/>
+  <path d="M420 620c130-70 330-110 580-110 120 0 220 10 300 28l-40 96c-190 40-430 60-680 48-88-4-164-12-226-24l66-38z" fill="rgba(255,255,255,0.22)"/>
+  <path d="M540 520c90-60 240-105 420-105 130 0 240 22 320 56l-28 56c-110-40-240-56-390-50-150 6-270 32-366 76l44-33z" fill="rgba(255,255,255,0.12)"/>
+  <circle cx="520" cy="710" r="22" fill="rgba(255,255,255,0.25)"/>
+  <circle cx="640" cy="722" r="18" fill="rgba(255,255,255,0.25)"/>
+  <circle cx="760" cy="730" r="18" fill="rgba(255,255,255,0.25)"/>
+  <text x="160" y="180" fill="rgba(255,255,255,0.75)" font-family="Inter, system-ui, -apple-system, Segoe UI, Roboto, Arial" font-size="34" font-weight="600">Photo placeholder</text>
+  <text x="160" y="228" fill="rgba(255,255,255,0.55)" font-family="Inter, system-ui, -apple-system, Segoe UI, Roboto, Arial" font-size="18">Replace with your listing images (16:10 recommended)</text>
+</svg>

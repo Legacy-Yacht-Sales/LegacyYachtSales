@@ -1,0 +1,34 @@
+[
+    {
+        "id": "tm-001",
+        "name": "Alex Reid",
+        "role": "Owner/ Lead Broker",
+        "bio": "With a strong understanding of both the yachting market and client service, Alex is a dedicated yacht broker committed to delivering seamless buying and selling experiences. Specializing in luxury vessels of all sizes, he combines market expertise, strategic marketing, and skilled negotiation to ensure clients achieve the best possible results. Known for professionalism, discretion, and attention to detail, Alex builds lasting relationships grounded in trust and performance.",
+        "photo": "/LegacyYachtSales/assets/img/team/team_20260303_e345e5510a3e.png",
+        "order": 1
+    },
+    {
+        "id": "tm-002",
+        "name": "Ronan Eaton",
+        "role": "Manager of Social media and web development",
+        "bio": "Ronan is a highly dedicated Social Media and Web Development Manager responsible for shaping the brokerage\u2019s digital presence and brand identity. With a strong eye for design and strategy, he oversees website development, content creation, and social media growth to ensure a seamless and engaging online experience. Focused on innovation, consistency, and performance, Ronan plays a key role in driving visibility, engagement, and lead generation across all digital platforms.",
+        "photo": "/LegacyYachtSales/assets/img/team/team_20260310_d572153af08c.jpg",
+        "order": 4
+    },
+    {
+        "id": "tm-596",
+        "name": "Will Bouldry",
+        "role": "Senior Broker",
+        "bio": "Will specializes in helping clients buy and sell quality yachts and vessels with confidence. With years of experience in the marine industry, he provides expert guidance throughout every step of the process\u2014from evaluating market value and preparing listings to negotiating offers and closing transactions. Will's ultimate goal is to make every deal smooth, transparent, and successful while building long-term relationships with clients who share a passion for life on the water.",
+        "photo": "/LegacyYachtSales/assets/img/team/team_20260310_3d220c2cca61.jpg",
+        "order": 3
+    },
+    {
+        "id": "tm-865",
+        "name": "Joe",
+        "role": "Investor",
+        "bio": "",
+        "photo": "/LegacyYachtSales/assets/img/team/team_20260310_3f441170eebb.png",
+        "order": 3
+    }
+]

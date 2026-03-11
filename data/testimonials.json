@@ -1,0 +1,37 @@
+[
+    {
+        "name": "Jordan M.",
+        "location": "Annapolis, MD",
+        "type": "Buyer",
+        "rating": 5,
+        "text": "Everything felt organized and verified. We got a walkthrough video within a day and closed without surprises."
+    },
+    {
+        "name": "Samantha R.",
+        "location": "Tampa, FL",
+        "type": "Seller",
+        "rating": 5,
+        "text": "They handled photos, inquiries, and negotiation with zero drama. Clear communication and a fast sale."
+    },
+    {
+        "name": "Chris D.",
+        "location": "Boston, MA",
+        "type": "Buyer",
+        "rating": 5,
+        "text": "No pressure\u2014just clean data and honest answers. The listing matched reality when we arrived."
+    },
+    {
+        "name": "Alyssa K.",
+        "location": "Charleston, SC",
+        "type": "Seller",
+        "rating": 5,
+        "text": "Professional from start to finish. Pricing guidance was transparent and the buyer screening saved time."
+    },
+    {
+        "name": "Marcus L.",
+        "location": "Seattle, WA",
+        "type": "Buyer",
+        "rating": 5,
+        "text": "Best browsing experience I\u2019ve seen for boats\u2014filters were fast and the specs were consistent."
+    }
+]
